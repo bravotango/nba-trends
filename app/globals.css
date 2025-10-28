@@ -23,4 +23,184 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  padding: 8px;
+}
+
+/* nav {
+  display: flex;
+  gap: 8px;
+  margin: 50px 0 0 0;
+}
+button {
+  border: 1px solid purple;
+  border-bottom: 0;
+  padding: 8px;
+  background-color: #eaeaea;
+}
+button.active {
+  background-color: purple;
+  color: #fff;
+}
+main {
+  border: 1px solid purple;
+  min-height: 400px;
+  padding: 20px;
+}
+h1 {
+  font-size: 18px;
+  font-weight: 900;
+} */
+
+/* body {
+  margin: 8px;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: 1px solid green;
+  border-bottom: 0;
+  padding: 16px;
+  cursor: pointer;
+}
+button.active {
+  background-color: green;
+  color: #fff;
+}
+main {
+  border: 1px solid green;
+  background-color: green;
+  border-top: 1px solid white;
+  color: #fff;
+  min-height: 420px;
+  padding: 16px;
+  @media screen and (min-width: 800px) {
+    width: 800px;
+  }
+}
+
+h1 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 900;
+} */
+/* 
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav button {
+  padding: 8px;
+  border: 1px solid green;
+  border-bottom: 0;
+}
+
+main {
+  border: 1px solid green;
+  min-height: 400px;
+  min-width: 260px;
+  padding: 8px;
+  @media screen and (min-width: 600px) {
+    width: 600px;
+  }
+}
+
+main h1 {
+  font-size: 18px;
+  color: green;
+  font-weight: 900;
+}
+
+button.active {
+  background-color: green;
+  color: #fff;
+} */
+
+/* nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav button {
+  border: 1px solid darkgreen;
+  border-bottom: 0;
+  padding: 8px;
+  background: white;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav button.active {
+  background-color: darkgreen;
+  color: white;
+}
+
+.tab-content {
+  position: relative;
+  border: 1px solid darkgreen;
+  min-height: 200px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.tab-panel {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  padding: 16px;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  transform: translateY(10px);
+  pointer-events: none;
+}
+
+.tab-panel.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: all;
+}
+
+h1 {
+  font-weight: 900;
+  font-size: 18px;
+  color: darkgreen;
+} */
+
+.btn {
+  padding: 8px;
+  cursor: pointer;
+  border: 1px solid darkgreen;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav button {
+  border: 1px solid darkgreen;
+  border-bottom: 0;
+  padding: 4px;
+}
+
+nav button.active {
+  color: #fff;
+  background-color: darkgreen;
+}
+
+main {
+  border: 1px solid darkgreen;
+  min-height: 400px;
+  padding: 8px;
+  @media screen and (min-width: 600px) {
+    width: 600px;
+  }
+
+  h1 {
+    color: darkgreen;
+    font-weight: 900;
+  }
 }
